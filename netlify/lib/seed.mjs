@@ -1,0 +1,113 @@
+export const seedProducts = [
+  {
+    id: 'cake-lychee-rose',
+    name: 'Lychee Rose Celebration Cake',
+    category: 'Premium Cake',
+    price: 1450,
+    description: 'সফট ক্রিম, লিচু ও হালকা রোজ ফিনিশিং—শান্ত ও এলিগ্যান্ট আয়োজনের জন্য।',
+    imageUrl: '/images/lychee-rose-cake.webp',
+    imageKey: null,
+    featured: true,
+    active: true,
+    sortOrder: 10,
+    createdAt: '2026-07-07T02:22:41+06:00',
+    updatedAt: '2026-07-07T02:22:41+06:00'
+  },
+  {
+    id: 'cake-kids-rainbow',
+    name: 'Kids Rainbow Birthday Cake',
+    category: 'Kids Cake',
+    price: 1800,
+    description: 'রঙিন রেইনবো থিম ও কাস্টম নামসহ শিশুদের জন্মদিনের জন্য আনন্দময় ডিজাইন।',
+    imageUrl: '/images/kids-rainbow-cake.webp',
+    imageKey: null,
+    featured: true,
+    active: true,
+    sortOrder: 20,
+    createdAt: '2026-07-07T02:22:41+06:00',
+    updatedAt: '2026-07-07T02:22:41+06:00'
+  },
+  {
+    id: 'cake-chocolate-dessert-tub',
+    name: 'Chocolate Dessert Tub',
+    category: 'Dessert Tub',
+    price: 450,
+    description: 'চকলেট ক্রিম, কোকো ও চকলেট চিপসের রিচ লেয়ারড ডেজার্ট।',
+    imageUrl: '/images/chocolate-dessert-tub.webp',
+    imageKey: null,
+    featured: false,
+    active: true,
+    sortOrder: 30,
+    createdAt: '2026-07-07T02:22:41+06:00',
+    updatedAt: '2026-07-07T02:22:41+06:00'
+  },
+  {
+    id: 'cake-racing-car',
+    name: 'Racing Car Theme Cake',
+    category: 'Theme Cake',
+    price: 2200,
+    description: 'কার, রেসিং চেক ও কাস্টম মেসেজসহ সাহসী থিম কেক।',
+    imageUrl: '/images/racing-car-cake.webp',
+    imageKey: null,
+    featured: true,
+    active: true,
+    sortOrder: 40,
+    createdAt: '2026-07-07T02:22:41+06:00',
+    updatedAt: '2026-07-07T02:22:41+06:00'
+  },
+  {
+    id: 'cake-white-chocolate',
+    name: 'White Chocolate Celebration Cake',
+    category: 'Celebration Cake',
+    price: 1650,
+    description: 'হোয়াইট চকলেট, গোল্ডেন পার্ল ও নরম ক্রিমের ক্লাসিক ডিজাইন।',
+    imageUrl: '/images/white-chocolate-cake.webp',
+    imageKey: null,
+    featured: false,
+    active: true,
+    sortOrder: 50,
+    createdAt: '2026-07-07T02:22:41+06:00',
+    updatedAt: '2026-07-07T02:22:41+06:00'
+  },
+  {
+    id: 'cake-elegant-floral',
+    name: 'Elegant Floral Cake',
+    category: 'Floral Cake',
+    price: 1750,
+    description: 'পিংক ফ্লোরাল সাজ ও মিনিমাল হোয়াইট ফিনিশিং—মা, আপু বা প্রিয়জনের জন্য।',
+    imageUrl: '/images/floral-cake.webp',
+    imageKey: null,
+    featured: true,
+    active: true,
+    sortOrder: 60,
+    createdAt: '2026-07-07T02:22:41+06:00',
+    updatedAt: '2026-07-07T02:22:41+06:00'
+  },
+  {
+    id: 'cake-chocolate-ganache-tub',
+    name: 'Chocolate Ganache Tub',
+    category: 'Dessert Tub',
+    price: 500,
+    description: 'স্মুথ ডার্ক চকলেট গানাশ ও চকলেট চিপস দিয়ে তৈরি।',
+    imageUrl: '/images/chocolate-ganache-tub.webp',
+    imageKey: null,
+    featured: false,
+    active: true,
+    sortOrder: 70,
+    createdAt: '2026-07-07T02:22:41+06:00',
+    updatedAt: '2026-07-07T02:22:41+06:00'
+  }
+];
+
+export const seedSettings = {
+  businessName: "Samia's Baking House",
+  phone: '01772-232626',
+  whatsapp: '8801772232626',
+  email: 'samiasbakinghouse@gmail.com',
+  address: 'ঝিনাইদহ সদর, ঝিনাইদহ',
+  heroTitle: 'আপনার বিশেষ দিনের জন্য সুন্দর, সুস্বাদু ও যত্নে বানানো কেক',
+  heroSubtitle: 'Custom birthday cake, celebration cake এবং dessert tub—আপনার পছন্দ অনুযায়ী অর্ডার করুন।',
+  notice: 'শুধু ঝিনাইদহ সদর এলাকায় অর্ডার নেওয়া হয়। তারিখ নিশ্চিত করতে আগেভাগে অর্ডার করুন।',
+  serviceArea: 'শুধু ঝিনাইদহ সদর উপজেলার মধ্যে অর্ডার ও ডেলিভারি সেবা দেওয়া হয়।',
+  mapEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d143139.10367006075!2d89.04968844482113!3d23.514244585875808!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39fee68f0ff8baf5%3A0x99cf9a417c71207d!2sJhenaidah%20Sadar%20Upazila!5e1!3m2!1sen!2sbd!4v1783370381214!5m2!1sen!2sbd'
+};

@@ -1,0 +1,29 @@
+SAMIA'S BAKING HOUSE — NETLIFY DEPLOY CHECKLIST
+
+1) Project folder terminal-এ:
+   npm install
+   npm run build
+
+2) GitHub-এ পুরো project push করুন। শুধু public folder নয়।
+
+3) Netlify → Add new project → Import from Git → repository select করুন।
+
+4) Environment variables যোগ করুন:
+   ADMIN_USERNAME = admin
+   ADMIN_PASSWORD = নিজের শক্তিশালী password
+
+5) Deploys → Trigger deploy → Deploy site
+
+6) Website:
+   https://YOUR-SITE.netlify.app/
+
+7) Admin:
+   https://YOUR-SITE.netlify.app/admin/
+
+8) Admin login করে Security tab থেকে password change করুন।
+
+9) Cake tab থেকে নতুন ছবি upload করে test করুন।
+
+10) Customer website refresh করে নতুন cake দেখা যাচ্ছে কি না দেখুন।
+
+নোট: Drag-and-drop static deploy নয়। Git deploy বা `npx netlify-cli@latest deploy --build --prod` ব্যবহার করুন।

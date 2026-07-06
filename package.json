@@ -1,0 +1,20 @@
+{
+  "name": "samias-baking-house-netlify",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Mobile-first bakery website with a Netlify Functions admin panel and Netlify Blobs storage.",
+  "scripts": {
+    "build": "node scripts/check-project.mjs",
+    "dev": "npx netlify-cli@latest dev",
+    "deploy": "npx netlify-cli@latest deploy --build",
+    "deploy:prod": "npx netlify-cli@latest deploy --build --prod"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^10.0.10",
+    "sharp": "^0.34.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

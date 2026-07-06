@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="ঝিনাইদহ সদরে কাস্টম কেক, জন্মদিনের কেক ও ডেজার্ট অর্ডার করুন Samia's Baking House থেকে।">
+  <meta name="theme-color" content="#fff8f2">
+  <meta property="og:title" content="Samia's Baking House">
+  <meta property="og:description" content="Made-to-order custom cake and dessert in Jhenaidah Sadar.">
+  <meta property="og:image" content="/images/floral-cake.webp">
+  <title>Samia's Baking House | Jhenaidah</title>
+  <link rel="icon" href="/images/logo-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script defer src="/assets/js/site.js"></script>
+</head>
+<body>
+  <div class="top-notice" id="top-notice">শুধু ঝিনাইদহ সদর এলাকায় অর্ডার নেওয়া হয়</div>
+
+  <header class="site-header" id="top">
+    <div class="shell nav-shell">
+      <a class="brand" href="#top" aria-label="Samia's Baking House home">
+        <img src="/images/logo-mark.svg" alt="" width="46" height="46">
+        <span><strong>Samia's</strong><small>Baking House</small></span>
+      </a>
+      <button class="menu-button" type="button" aria-label="Menu" aria-controls="main-menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-menu" id="main-menu">
+        <a href="#cakes">কেক</a>
+        <a href="#quality">গুণগত মান</a>
+        <a href="#location">এলাকা</a>
+        <a href="#contact">যোগাযোগ</a>
+        <button class="button button-small js-order" type="button">অর্ডার করুন</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="shell hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span></span> Homemade • Fresh • Made to order</div>
+          <h1 id="hero-title">আপনার বিশেষ দিনের জন্য সুন্দর, সুস্বাদু ও যত্নে বানানো কেক</h1>
+          <p id="hero-subtitle">Custom birthday cake, celebration cake এবং dessert tub—আপনার পছন্দ অনুযায়ী অর্ডার করুন।</p>
+          <div class="hero-actions">
+            <button class="button js-order" type="button">কাস্টম অর্ডার দিন</button>
+            <a class="button button-soft" href="#cakes">কেক দেখুন</a>
+          </div>
+          <div class="trust-chips">
+            <span>✓ ফ্রেশ প্রস্তুতি</span>
+            <span>✓ কাস্টম ডিজাইন</span>
+            <span>✓ পরিষ্কার প্যাকেজিং</span>
+          </div>
+        </div>
+
+        <div class="hero-gallery reveal" aria-label="কেকের ছবি">
+          <figure class="hero-main"><img src="/images/floral-cake.webp" alt="Floral custom cake" fetchpriority="high"></figure>
+          <figure class="hero-mini hero-mini-one"><img src="/images/kids-rainbow-cake.webp" alt="Kids rainbow cake"></figure>
+          <figure class="hero-mini hero-mini-two"><img src="/images/racing-car-cake.webp" alt="Racing car theme cake"></figure>
+          <div class="hero-seal"><strong>100%</strong><span>Made with care</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="promise-row" aria-label="সেবার সুবিধা">
+      <div class="shell promise-grid">
+        <article><b>01</b><div><strong>পছন্দমতো ডিজাইন</strong><span>থিম বা রেফারেন্স ছবি অনুযায়ী</span></div></article>
+        <article><b>02</b><div><strong>দাম আগে নিশ্চিত</strong><span>সাইজ ও ডিজাইন বুঝে পরিষ্কার হিসাব</span></div></article>
+        <article><b>03</b><div><strong>যত্নে হ্যান্ডওভার</strong><span>পিকআপ বা ডেলিভারির জন্য প্রস্তুত</span></div></article>
+      </div>
+    </section>
+
+    <section class="section cakes-section" id="cakes">
+      <div class="shell">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow"><span></span> Our cake collection</div>
+            <h2>আজ কোন কেকটা আপনার?</h2>
+            <p>দাম শুরু মূল্য। সাইজ, ফ্লেভার ও ডিজাইন অনুযায়ী চূড়ান্ত দাম নিশ্চিত করা হবে।</p>
+          </div>
+        </div>
+        <div class="filter-scroll" id="category-filters" aria-label="কেক category">
+          <button class="filter-pill active" data-filter="all" type="button">সব</button>
+        </div>
+        <div class="product-grid" id="product-grid" aria-live="polite">
+          <div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div>
+        </div>
+        <div class="load-error" id="load-error" hidden>
+          <strong>কেকের তালিকা লোড হয়নি</strong>
+          <button class="text-button" id="retry-load" type="button">আবার চেষ্টা করুন</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section quality-section" id="quality">
+      <div class="shell quality-grid">
+        <div class="quality-photo reveal">
+          <img src="/images/lychee-rose-cake.webp" alt="Freshly prepared celebration cake" loading="lazy">
+          <div class="quality-card"><strong>Made fresh</strong><span>প্রতিটি অর্ডার আলাদাভাবে প্রস্তুত</span></div>
+        </div>
+        <div class="quality-copy reveal">
+          <div class="eyebrow light"><span></span> Care in every layer</div>
+          <h2>সুন্দর দেখানোর পাশাপাশি স্বাদ ও পরিচ্ছন্নতায়ও যত্ন</h2>
+          <p>কেক অর্ডার পাওয়ার পর প্রস্তুত করা হয়। প্রয়োজনীয় তথ্য আগে থেকে নিশ্চিত করা হয়, যাতে আপনার বিশেষ দিনে কোনো অপ্রত্যাশিত ঝামেলা না থাকে।</p>
+          <div class="quality-list">
+            <article><i>✓</i><div><strong>Fresh preparation</strong><span>আগে থেকে পড়ে থাকা কেক নয়</span></div></article>
+            <article><i>✓</i><div><strong>Clean handling</strong><span>পরিচ্ছন্ন প্রস্তুতি ও প্যাকেজিং</span></div></article>
+            <article><i>✓</i><div><strong>Clear confirmation</strong><span>ডিজাইন, সাইজ, দাম ও সময় নিশ্চিত</span></div></article>
+          </div>
+          <p class="allergy-note">অ্যালার্জি বা বিশেষ dietary requirement থাকলে অর্ডারের আগে অবশ্যই জানাবেন।</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section steps-section">
+      <div class="shell">
+        <div class="section-head centered reveal">
+          <div class="eyebrow"><span></span> Easy ordering</div>
+          <h2>তিন ধাপে অর্ডার</h2>
+        </div>
+        <div class="steps-grid">
+          <article class="reveal"><b>1</b><h3>কেক বেছে নিন</h3><p>Gallery থেকে পছন্দ করুন বা নিজের ডিজাইন জানান।</p></article>
+          <article class="reveal"><b>2</b><h3>তথ্য পাঠান</h3><p>তারিখ, সাইজ, লেখা ও ডেলিভারি লোকেশন দিন।</p></article>
+          <article class="reveal"><b>3</b><h3>কনফার্ম করুন</h3><p>WhatsApp-এ দাম ও সময় নিশ্চিত করে অর্ডার সম্পন্ন করুন।</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section location-section" id="location">
+      <div class="shell location-grid">
+        <div class="location-copy reveal">
+          <div class="eyebrow"><span></span> Jhenaidah Sadar</div>
+          <h2>আমাদের সেবা এলাকা</h2>
+          <p id="service-area">শুধু ঝিনাইদহ সদর উপজেলার মধ্যে অর্ডার ও ডেলিভারি সেবা দেওয়া হয়।</p>
+          <div class="location-info"><span>📍</span><strong id="business-address">ঝিনাইদহ সদর, ঝিনাইদহ</strong></div>
+          <button class="button js-order" type="button">এলাকা লিখে অর্ডার দিন</button>
+        </div>
+        <div class="map-wrap reveal">
+          <iframe id="map-frame" title="Jhenaidah Sadar map" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="shell contact-grid">
+        <div class="contact-copy reveal">
+          <div class="eyebrow"><span></span> Let’s make something sweet</div>
+          <h2>আপনার অনুষ্ঠানের তারিখটা আজই বুক করুন</h2>
+          <p id="site-notice">তারিখ নিশ্চিত করতে আগেভাগে অর্ডার করুন।</p>
+          <div class="contact-links">
+            <a id="phone-link" href="tel:01772232626"><span>ফোন</span><strong id="phone-text">01772-232626</strong></a>
+            <a id="email-link" href="mailto:samiasbakinghouse@gmail.com"><span>Email</span><strong id="email-text">samiasbakinghouse@gmail.com</strong></a>
+          </div>
+        </div>
+        <div class="contact-order reveal">
+          <span class="small-label">Quick order</span>
+          <h3>কোন ধরনের কেক দরকার?</h3>
+          <button class="button button-full js-order" type="button">অর্ডার ফর্ম খুলুন</button>
+          <a class="whatsapp-link" id="whatsapp-link" href="https://wa.me/8801772232626" target="_blank" rel="noopener">WhatsApp-এ সরাসরি কথা বলুন →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div class="brand footer-brand">
+        <img src="/images/logo-mark.svg" alt="" width="42" height="42">
+        <span><strong>Samia's</strong><small>Baking House</small></span>
+      </div>
+      <p>© imemusfiq. designer & developer <span id="year"></span> </p>
+    </div>
+  </footer>
+
+  <div class="mobile-actions" aria-label="দ্রুত যোগাযোগ">
+    <a id="mobile-call" href="tel:01772232626">কল করুন</a>
+    <button class="js-order" type="button">অর্ডার দিন</button>
+  </div>
+
+  <dialog class="order-dialog" id="order-dialog">
+    <form class="order-panel" id="order-form">
+      <button class="dialog-close" id="dialog-close" type="button" aria-label="Close">×</button>
+      <div class="dialog-head">
+        <span class="small-label">Custom order</span>
+        <h2>কেক অর্ডারের তথ্য দিন</h2>
+        <p>Submit করার পর WhatsApp খুলবে। সেখানে message পাঠিয়ে অর্ডার নিশ্চিত করুন।</p>
+      </div>
+      <div class="form-grid">
+        <label><span>আপনার নাম *</span><input name="customerName" autocomplete="name" required maxlength="80"></label>
+        <label><span>ফোন নম্বর *</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required maxlength="30"></label>
+        <label class="full"><span>কেক *</span><select name="cakeId" id="cake-select" required><option value="">কেক বেছে নিন</option><option value="custom">নিজস্ব Custom Cake</option></select></label>
+        <input type="hidden" name="cakeName" id="cake-name">
+        <label><span>অনুষ্ঠানের তারিখ *</span><input name="eventDate" type="date" required></label>
+        <label><span>সাইজ / ওজন</span><input name="size" placeholder="যেমন: ২ পাউন্ড" maxlength="40"></label>
+        <label class="full"><span>ডেলিভারি বা পিকআপ স্থান *</span><input name="location" required maxlength="180" placeholder="ঝিনাইদহ সদরের এলাকার নাম"></label>
+        <label class="full"><span>ডিজাইন, ফ্লেভার বা বিশেষ নির্দেশনা</span><textarea name="notes" rows="4" maxlength="800" placeholder="কেকের লেখা, রং, থিম ইত্যাদি"></textarea></label>
+      </div>
+      <p class="form-message" id="form-message" role="status"></p>
+      <button class="button button-full submit-order" type="submit"><span>Order save করে WhatsApp খুলুন</span></button>
+      <small class="privacy-note">আপনার দেওয়া তথ্য শুধু অর্ডার পরিচালনার জন্য ব্যবহার করা হবে।</small>
+    </form>
+  </dialog>
+</body>
+</html>

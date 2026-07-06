@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#2b1b17">
+  <title>Admin | Samia's Baking House</title>
+  <link rel="icon" href="/images/logo-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/admin.css">
+  <script defer src="/assets/js/admin.js"></script>
+</head>
+<body>
+  <main class="login-screen" id="login-screen">
+    <section class="login-card">
+      <a class="admin-brand" href="/">
+        <img src="/images/logo-mark.svg" alt="" width="54" height="54">
+        <span><strong>Samia's Baking House</strong><small>Netlify Admin</small></span>
+      </a>
+      <div class="login-copy">
+        <span class="kicker">Secure access</span>
+        <h1>Admin panel</h1>
+        <p>কেক, ছবি, দাম, অর্ডার ও website settings এখান থেকে পরিচালনা করুন।</p>
+      </div>
+      <form id="login-form" class="stack-form">
+        <label><span>Username</span><input name="username" autocomplete="username" required></label>
+        <label><span>Password</span><input name="password" type="password" autocomplete="current-password" required></label>
+        <p class="form-alert" id="login-alert" role="alert"></p>
+        <button class="primary-button" type="submit">Login</button>
+      </form>
+      <a class="back-link" href="/">← Website-এ ফিরে যান</a>
+    </section>
+  </main>
+
+  <div class="admin-app" id="admin-app" hidden>
+    <header class="admin-header">
+      <div class="admin-shell header-row">
+        <a class="admin-brand compact" href="/">
+          <img src="/images/logo-mark.svg" alt="" width="42" height="42">
+          <span><strong>Samia's</strong><small>Admin panel</small></span>
+        </a>
+        <div class="header-actions">
+          <a class="ghost-button" href="/" target="_blank" rel="noopener">Website দেখুন</a>
+          <button class="icon-button" id="logout-button" type="button" title="Logout">↗</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="admin-shell admin-layout">
+      <nav class="admin-tabs" aria-label="Admin sections">
+        <button class="tab-button active" data-tab="products" type="button"><span>◫</span> কেক</button>
+        <button class="tab-button" data-tab="orders" type="button"><span>◎</span> অর্ডার</button>
+        <button class="tab-button" data-tab="settings" type="button"><span>⚙</span> Settings</button>
+        <button class="tab-button" data-tab="security" type="button"><span>⌁</span> Security</button>
+      </nav>
+
+      <section class="admin-content">
+        <div class="panel active" id="panel-products" data-panel="products">
+          <div class="panel-head">
+            <div><span class="kicker">Cake catalogue</span><h1>কেক পরিচালনা</h1><p>নতুন কেক যোগ করুন, দাম বদলান অথবা পুরোনো কেক মুছে দিন।</p></div>
+            <button class="primary-button" id="add-product" type="button">+ নতুন কেক</button>
+          </div>
+          <div class="stats-row" id="product-stats"></div>
+          <div class="admin-grid" id="admin-product-grid"><div class="admin-skeleton"></div><div class="admin-skeleton"></div></div>
+        </div>
+
+        <div class="panel" id="panel-orders" data-panel="orders">
+          <div class="panel-head">
+            <div><span class="kicker">Customer requests</span><h1>অর্ডারসমূহ</h1><p>Website থেকে জমা দেওয়া অর্ডার এবং বর্তমান status দেখুন।</p></div>
+            <button class="ghost-button" id="refresh-orders" type="button">↻ Refresh</button>
+          </div>
+          <div class="order-filters" id="order-filters"></div>
+          <div class="order-list" id="order-list"><div class="admin-skeleton wide"></div></div>
+        </div>
+
+        <div class="panel" id="panel-settings" data-panel="settings">
+          <div class="panel-head">
+            <div><span class="kicker">Website content</span><h1>Website settings</h1><p>যোগাযোগের তথ্য, headline, service area এবং Google Map বদলান।</p></div>
+          </div>
+          <form class="settings-form card" id="settings-form">
+            <div class="form-section">
+              <h2>ব্যবসার তথ্য</h2>
+              <div class="form-grid">
+                <label><span>Business name</span><input name="businessName" required maxlength="100"></label>
+                <label><span>Phone</span><input name="phone" required maxlength="30"></label>
+                <label><span>WhatsApp number</span><input name="whatsapp" inputmode="numeric" required maxlength="30"></label>
+                <label><span>Email</span><input name="email" type="email" required maxlength="120"></label>
+                <label class="full"><span>ঠিকানা</span><input name="address" required maxlength="180"></label>
+              </div>
+            </div>
+            <div class="form-section">
+              <h2>Homepage লেখা</h2>
+              <div class="form-grid">
+                <label class="full"><span>Main headline</span><textarea name="heroTitle" rows="2" required maxlength="180"></textarea></label>
+                <label class="full"><span>Subheadline</span><textarea name="heroSubtitle" rows="3" required maxlength="300"></textarea></label>
+                <label class="full"><span>Top notice</span><textarea name="notice" rows="2" maxlength="400"></textarea></label>
+                <label class="full"><span>Service area</span><textarea name="serviceArea" rows="3" required maxlength="400"></textarea></label>
+              </div>
+            </div>
+            <div class="form-section">
+              <h2>Google Map</h2>
+              <label><span>Google Maps embed URL</span><textarea name="mapEmbedUrl" rows="5" maxlength="1600" placeholder="https://www.google.com/maps/embed?pb=..."></textarea></label>
+              <p class="field-help">পুরো iframe নয়, শুধু iframe-এর <code>src="..."</code> এর ভেতরের URL দিন।</p>
+            </div>
+            <p class="form-alert" id="settings-alert" role="status"></p>
+            <button class="primary-button save-button" type="submit">Settings save করুন</button>
+          </form>
+        </div>
+
+        <div class="panel" id="panel-security" data-panel="security">
+          <div class="panel-head">
+            <div><span class="kicker">Account security</span><h1>Password পরিবর্তন</h1><p>শক্তিশালী এবং অন্য কোথাও ব্যবহার করা হয়নি এমন password দিন।</p></div>
+          </div>
+          <form class="security-card card" id="password-form">
+            <label><span>বর্তমান password</span><input name="currentPassword" type="password" autocomplete="current-password" required></label>
+            <label><span>নতুন password</span><input name="newPassword" type="password" autocomplete="new-password" minlength="10" required></label>
+            <label><span>নতুন password আবার লিখুন</span><input name="confirmPassword" type="password" autocomplete="new-password" minlength="10" required></label>
+            <p class="form-alert" id="password-alert" role="status"></p>
+            <button class="primary-button" type="submit">Password বদলান</button>
+          </form>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <dialog class="product-dialog" id="product-dialog">
+    <form class="product-form" id="product-form">
+      <button class="dialog-close" id="product-dialog-close" type="button" aria-label="Close">×</button>
+      <div class="dialog-heading">
+        <span class="kicker">Cake details</span>
+        <h2 id="product-form-title">নতুন কেক যোগ করুন</h2>
+      </div>
+      <input type="hidden" name="id">
+      <div class="image-upload">
+        <div class="image-preview" id="image-preview"><span>কেকের ছবি</span></div>
+        <label class="upload-button"><input name="image" id="product-image" type="file" accept="image/jpeg,image/png,image/webp"><span>ছবি বেছে নিন</span></label>
+        <small>JPG, PNG বা WebP। Mobile থেকে বড় ছবি দিলে upload-এর আগে স্বয়ংক্রিয়ভাবে ছোট হবে।</small>
+      </div>
+      <div class="form-grid">
+        <label class="full"><span>কেকের নাম *</span><input name="name" required maxlength="100"></label>
+        <label><span>Category *</span><select name="category" required></select></label>
+        <label><span>শুরু মূল্য (৳) *</span><input name="price" type="number" inputmode="numeric" min="0" max="1000000" required></label>
+        <label><span>Display order</span><input name="sortOrder" type="number" inputmode="numeric" min="0"></label>
+        <div class="toggle-row">
+          <label class="switch-label"><input name="featured" type="checkbox"><span>Featured</span></label>
+          <label class="switch-label"><input name="active" type="checkbox" checked><span>Website-এ দেখান</span></label>
+        </div>
+        <label class="full"><span>Description</span><textarea name="description" rows="4" maxlength="600"></textarea></label>
+      </div>
+      <p class="form-alert" id="product-alert" role="status"></p>
+      <button class="primary-button save-button" type="submit">কেক save করুন</button>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>
